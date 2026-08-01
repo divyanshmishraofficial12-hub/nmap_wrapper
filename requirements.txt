@@ -1,2 +1,0 @@
-# This tool uses Rich for interactive terminal formatting.
-rich>=13.0.0
